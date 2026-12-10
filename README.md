@@ -2,11 +2,11 @@
 
 This is my web scraping capstone for Code the Dream Python 100. I'm scraping current weather for cities around the world from timeanddate.com with Selenium, cleaning it with pandas, saving it to a SQLite database, and building a Streamlit dashboard on top of it so you can compare temperatures, conditions and wind by continent.
 
-## Where I'm at (week 8)
+## Where I'm at (weeks 9-10)
 
 - [x] Scraper (Selenium) -> raw CSVs
 - [x] Cleaning (pandas) -> clean CSVs
-- [ ] SQLite database + command line queries
+- [x] SQLite database + command line queries
 - [ ] Streamlit dashboard
 
 ## Data source
@@ -39,9 +39,11 @@ Run everything from the project root.
 ```bash
 python scraper/scrape_weather.py   # scrapes the site -> data/raw/*.csv (takes about a minute)
 python cleaning/clean_weather.py   # cleans the raw data -> data/clean/*.csv
+python database/load_db.py         # loads every CSV into its own table in data/weather.db
+python database/query_db.py        # command line queries (menu)
 ```
 
-The raw and clean CSVs are already in the repo, so you can skip the scraper if you just want to look at the data.
+The raw and clean CSVs and `data/weather.db` are already in the repo, so you can skip the scraper if you just want to look at the data.
 
 ## What the scraper collects
 
@@ -78,3 +80,32 @@ The raw and clean CSVs are already in the repo, so you can skip the scraper if y
 - Groups by continent into a summary table
 
 Output in `data/clean/`: `world_weather_clean.csv`, `cities_weather_clean.csv` and `continent_summary.csv`.
+
+## The database
+
+`database/load_db.py` reads each CSV with pandas and writes it to its own table in `data/weather.db` with `to_sql`. I load the raw files too, so I can compare raw vs clean straight in SQL.
+
+| table | from | rows |
+|---|---|---|
+| raw_world_weather | data/raw/world_weather_raw.csv | 143 |
+| raw_continent_weather | data/raw/continent_weather_raw.csv | 620 |
+| world_weather | data/clean/world_weather_clean.csv | 143 |
+| cities_weather | data/clean/cities_weather_clean.csv | 611 |
+| continent_summary | data/clean/continent_summary.csv | 6 |
+
+`city_url` (the city's page on timeanddate) is the key that links the tables.
+
+## Querying from the command line
+
+`database/query_db.py` runs with a menu, or you can pass a command directly:
+
+```bash
+python database/query_db.py summary            # continent averages
+python database/query_db.py hottest 10         # 10 hottest cities right now
+python database/query_db.py coldest 5
+python database/query_db.py continent Europe   # every city in a continent
+python database/query_db.py country Brazil     # every city in a country
+python database/query_db.py conditions         # sky conditions by continent (GROUP BY)
+python database/query_db.py compare            # big cities vs their continent average (JOIN)
+python database/query_db.py cleaning           # raw vs clean side by side (JOIN + LEFT JOIN)
+```
