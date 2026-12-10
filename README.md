@@ -1,28 +1,60 @@
 # Weather Around The World - Web Scraping Capstone
 
-This is my web scraping capstone for Code the Dream Python 100. I'm scraping current weather for cities around the world from timeanddate.com with Selenium, cleaning it with pandas, saving it to a SQLite database, and building a Streamlit dashboard on top of it so you can compare temperatures, conditions and wind by continent.
+This is my web scraping capstone for Code the Dream Python 100. I scraped the current weather for 620 cities around the world from timeanddate.com with Selenium, cleaned it with pandas, saved it to a SQLite database, and built a Streamlit dashboard on top of it so you can compare temperatures, sky conditions and wind by continent.
 
-## Where I'm at (weeks 9-10)
+![Dashboard screenshot](docs/dashboard.png)
 
-- [x] Scraper (Selenium) -> raw CSVs
-- [x] Cleaning (pandas) -> clean CSVs
-- [x] SQLite database + command line queries
-- [ ] Streamlit dashboard
+## Summary
 
-## Data source
+The project is four programs that run one after the other:
 
-[Weather Around The World](https://www.timeanddate.com/weather/) on timeanddate.com.
+1. **Scraper** (`scraper/scrape_weather.py`) - Selenium opens the world weather page and the 6 continent pages and saves every table row to raw CSVs.
+2. **Cleaning** (`cleaning/clean_weather.py`) - pandas loads the raw CSVs, prints a before and after, fixes missing / duplicate / bad values, adds new columns and saves clean CSVs.
+3. **Database** (`database/load_db.py` and `database/query_db.py`) - loads every CSV into its own SQLite table, then a command line program lets you query it (with JOINs).
+4. **Dashboard** (`dashboard/streamlit_app.py`) - Streamlit + Plotly dashboard that reads the database. The sidebar filters drive every chart.
 
-I scrape 7 pages, once each:
+What I found in my snapshot (scraped 2026-12-10 around 07:30 UTC):
 
-- `/weather/` - the main table of about 140 big cities
+- Australia & Pacific was the warmest continent on average (27.3°C) because it's summer down there. Europe was the coldest (2.2°C).
+- The hottest city was Alice Springs, Australia at 40°C. The coldest was Verkhoyansk, Russia at -45°C. Asia has the biggest spread by far, from Siberia to Jakarta.
+- Cloudy skies were the most common (298 of 611 cities), then clear / sunny (183).
+- The data isn't perfect: 9 cities had no weather reported, a few had "Not available" for wind, and one station said 148 mph wind with "Passing clouds", which I treat as a bad reading.
+
+## Data source and robots.txt
+
+Data comes from [Weather Around The World](https://www.timeanddate.com/weather/) on timeanddate.com, the site the course recommends.
+
+I scrape 7 pages, once each per run:
+
+- `/weather/` - the main table of 143 big cities
 - `/weather/?continent=africa`, `asia`, `australasia`, `europe`, `namerica`, `samerica` - one table per continent
 
-Before scraping I checked https://www.timeanddate.com/robots.txt. For normal user agents it only blocks weather URLs with `sort` or `hd=` in them (sorted tables and historic/hourly data), so I stay away from those. The scraper waits 5 seconds between pages, uses a normal browser user-agent, never asks for the same URL twice, and stops if the site shows a bot check page instead of trying to get around it.
+Before scraping I read https://www.timeanddate.com/robots.txt. For normal user agents (`User-agent: *`) it only blocks weather URLs with `sort` or `hd=` in them (`/weather/*sort*`, `/weather/*?hd=*`, and the historic/hourly `hd=` pages). The main page and the `?continent=` pages are allowed, and I never click the sort links. There's no crawl-delay, but I still:
+
+- wait 5 seconds between pages
+- send a normal browser user-agent
+- keep a set of visited URLs so nothing gets requested twice
+- stop if the site shows a bot check page instead of trying to get around it
+
+The site's HTML also has a note that scripts downloading content need permission, so I kept this small: 7 page loads for a class project, and the data is already saved in the repo so nobody has to scrape again to run it.
+
+## Project layout
+
+```
+scraper/scrape_weather.py      program 1: Selenium scraper
+cleaning/clean_weather.py      program 2: pandas cleaning
+database/load_db.py            program 3a: CSVs -> SQLite
+database/query_db.py           program 3b: command line queries
+dashboard/streamlit_app.py     program 4: Streamlit dashboard
+data/raw/                      raw CSVs from the scraper
+data/clean/                    clean CSVs
+data/weather.db                SQLite database
+docs/dashboard.png             screenshot
+```
 
 ## Setup
 
-You need Python 3.11+ and Google Chrome.
+You need Python 3.11+ and Google Chrome (only for the scraper).
 
 ```bash
 git clone <this repo>
@@ -32,22 +64,52 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Run it
+The raw CSVs, clean CSVs and `data/weather.db` are already in the repo, so you can go straight to the dashboard if you want.
+
+## How to run each program
 
 Run everything from the project root.
 
+**1. Scrape** (about a minute, needs Chrome; webdriver-manager downloads the right driver)
+
 ```bash
-python scraper/scrape_weather.py   # scrapes the site -> data/raw/*.csv (takes about a minute)
-python cleaning/clean_weather.py   # cleans the raw data -> data/clean/*.csv
-python database/load_db.py         # loads every CSV into its own table in data/weather.db
-python database/query_db.py        # command line queries (menu)
+python scraper/scrape_weather.py
 ```
 
-The raw and clean CSVs and `data/weather.db` are already in the repo, so you can skip the scraper if you just want to look at the data.
+Saves `data/raw/world_weather_raw.csv` (143 rows) and `data/raw/continent_weather_raw.csv` (620 rows).
+
+**2. Clean**
+
+```bash
+python cleaning/clean_weather.py
+```
+
+Prints the before snapshot, what got fixed, the after snapshot and a continent summary. Saves `data/clean/world_weather_clean.csv`, `cities_weather_clean.csv` and `continent_summary.csv`.
+
+**3. Database**
+
+```bash
+python database/load_db.py
+python database/query_db.py                    # menu
+python database/query_db.py summary            # continent averages
+python database/query_db.py hottest 10         # 10 hottest cities
+python database/query_db.py coldest 5
+python database/query_db.py continent Europe   # every city in a continent
+python database/query_db.py country Brazil     # every city in a country
+python database/query_db.py conditions         # sky conditions by continent (GROUP BY)
+python database/query_db.py compare            # big cities vs their continent average (JOIN)
+python database/query_db.py cleaning           # raw vs clean side by side (JOIN + LEFT JOIN)
+```
+
+**4. Dashboard**
+
+```bash
+streamlit run dashboard/streamlit_app.py
+```
+
+Then open http://localhost:8501.
 
 ## What the scraper collects
-
-`data/raw/world_weather_raw.csv` (main page) and `data/raw/continent_weather_raw.csv` (continent pages, plus a `continent` column):
 
 | column | example |
 |---|---|
@@ -61,29 +123,27 @@ The raw and clean CSVs and `data/weather.db` are already in the repo, so you can
 | local_time | Thu 7:32 am |
 | source_page | page it came from |
 | scraped_at_utc | 2026-12-10 07:31:59 |
+| continent | Africa (continent pages only) |
+
+Every field is read with a helper that returns an empty value if the tag is missing, so one bad row doesn't crash the run.
 
 ## What the cleaning does
-
-`cleaning/clean_weather.py` prints a before snapshot (shape, missing values, types, first rows), cleans, then prints the after snapshot so you can compare.
 
 - Trims extra spaces and line breaks
 - Turns the site's "? Not available" values into real missing values
 - Drops exact duplicates and duplicate city pages
-- Drops rows that have no temperature and no condition (some stations just don't report)
+- Drops cities with no temperature and no condition (9 of 620)
 - Turns "79 °F" into numbers in both °F and °C, and "3 mph" into mph and km/h
+- Treats wind over 100 mph as a bad reading (1 city)
 - Wind direction: removes "From", and labels 0 mph as "Calm" (the site shows no arrow for calm wind)
 - Splits names like "San Jose (US-CA)" into city and region, and "Réunion (French)" into just the country
-- Splits the condition "Haze. Warm" into the sky part ("Haze") and how it feels ("Warm"), then groups the sky into buckets like Cloudy, Rain, Snow / Ice
-- Parses local time into a 24h time, hour and part of day
+- Splits the condition "Haze. Warm" into the sky ("Haze") and how it feels ("Warm"), then groups the sky into Clear / Sunny, Cloudy, Fog / Haze, Rain, Snow / Ice, Thunderstorm
+- Parses local time into a 24h time, hour and part of day (night, morning, afternoon, evening)
 - Adds a temperature band (Freezing, Cold, Mild, Warm, Hot)
-- Adds the continent to the main world table by matching city page URLs
+- Adds the continent to the main world table by matching city page URLs, and flags which cities are on the main page
 - Groups by continent into a summary table
 
-Output in `data/clean/`: `world_weather_clean.csv`, `cities_weather_clean.csv` and `continent_summary.csv`.
-
 ## The database
-
-`database/load_db.py` reads each CSV with pandas and writes it to its own table in `data/weather.db` with `to_sql`. I load the raw files too, so I can compare raw vs clean straight in SQL.
 
 | table | from | rows |
 |---|---|---|
@@ -93,19 +153,35 @@ Output in `data/clean/`: `world_weather_clean.csv`, `cities_weather_clean.csv` a
 | cities_weather | data/clean/cities_weather_clean.csv | 611 |
 | continent_summary | data/clean/continent_summary.csv | 6 |
 
-`city_url` (the city's page on timeanddate) is the key that links the tables.
+One table per CSV. I load the raw files too so I can compare raw vs clean in SQL and in the dashboard. `city_url` is the key that links the tables.
 
-## Querying from the command line
+## The dashboard
 
-`database/query_db.py` runs with a menu, or you can pass a command directly:
+Sidebar controls: temperature unit (°C / °F), continents (multiselect), temperature range (slider), sky type (multiselect), big cities only (checkbox), and how many cities to show in the hottest / coldest chart (slider). Every chart, the numbers at the top and the table use the same filtered data.
 
-```bash
-python database/query_db.py summary            # continent averages
-python database/query_db.py hottest 10         # 10 hottest cities right now
-python database/query_db.py coldest 5
-python database/query_db.py continent Europe   # every city in a continent
-python database/query_db.py country Brazil     # every city in a country
-python database/query_db.py conditions         # sky conditions by continent (GROUP BY)
-python database/query_db.py compare            # big cities vs their continent average (JOIN)
-python database/query_db.py cleaning           # raw vs clean side by side (JOIN + LEFT JOIN)
-```
+1. Box plot of temperatures by continent, with every city as a dot
+2. Scatter plot of temperature vs wind speed, colored by continent
+3. Bar chart of how many cities have each sky type
+4. Hottest and coldest cities bar charts
+5. Average temperature by continent and local time of day
+
+Under the charts there's the data table and a "Before vs after cleaning" section. Each continent keeps the same color in every chart.
+
+## Rubric checklist
+
+| Rubric item | Where |
+|---|---|
+| Uses Selenium to get the data | `scraper/scrape_weather.py` |
+| Handles missing tags, pagination, user-agent | `safe_text` / `safe_attr` helpers, loops over the 6 continent pages, custom user-agent, retries |
+| Saves raw data as CSV | `data/raw/*.csv` |
+| No duplicate or redundant requests | `visited` set, one load per page, 5 second delay |
+| Loads raw data into pandas | `cleaning/clean_weather.py` |
+| Cleans missing, duplicate, malformed entries | `clean()` in `clean_weather.py` |
+| Transformations, groupings, filters | °C/°F, mph/km/h, sky groups, temp bands, day part, continent summary |
+| Shows before/after | printed by `clean_weather.py`, `query_db.py cleaning`, and the dashboard expander |
+| Saves clean data to SQLite | `database/load_db.py` -> `data/weather.db` |
+| 3+ visualizations | 5 Plotly charts in `dashboard/streamlit_app.py` |
+| Dropdowns / sliders that change the charts | sidebar filters |
+| Streamlit dashboard with titles and instructions | `dashboard/streamlit_app.py` |
+| Dependencies listed | `requirements.txt` |
+| README with summary, setup, screenshot | this file |
