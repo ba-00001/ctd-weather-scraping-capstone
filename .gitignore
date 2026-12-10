@@ -1,0 +1,13 @@
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# local tool / agent stuff (keep out of this repo)
+.claude/
+CLAUDE.md
+projectguidefordev/
+
+# os
+.DS_Store
