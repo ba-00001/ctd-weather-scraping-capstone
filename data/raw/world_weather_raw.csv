@@ -1,0 +1,147 @@
+city,city_url,country,condition,temperature,wind,wind_direction,local_time,source_page,scraped_at_utc
+Accra,https://www.timeanddate.com/weather/ghana/accra,Ghana,Haze. Warm,79 °F,3 mph,From West-northwest,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Addis Ababa,https://www.timeanddate.com/weather/ethiopia/addis-ababa,Ethiopia,Partly sunny. Cool,61 °F,10 mph,From Northeast,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Adelaide,https://www.timeanddate.com/weather/australia/adelaide,Australia,Mild,72 °F,6 mph,From West,Thu 6:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Algiers,https://www.timeanddate.com/weather/algeria/algiers,Algeria,Passing clouds. Cool,58 °F,0 mph,,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Almaty,https://www.timeanddate.com/weather/kazakstan/almaty,Kazakhstan,Ice fog. Chilly,27 °F,1 mph,From North-northeast,Thu 12:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Amman,https://www.timeanddate.com/weather/jordan/amman,Jordan,Partly sunny. Cool,48 °F,6 mph,From Southwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Amsterdam,https://www.timeanddate.com/weather/netherlands/amsterdam,Netherlands,Light rain. Passing clouds,52 °F,18 mph,From West-southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Anadyr,https://www.timeanddate.com/weather/russia/anadyr,Russia,Clear. Extremely cold,-17 °F,9 mph,From Northwest,Thu 7:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Anchorage,https://www.timeanddate.com/weather/usa/anchorage,USA,Clear. Chilly,25 °F,8 mph,From North-northeast,Wed 10:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Ankara,https://www.timeanddate.com/weather/turkey/ankara,Turkey,Scattered clouds. Cold,25 °F,3 mph,From South-southwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Antananarivo,https://www.timeanddate.com/weather/madagascar/antananarivo,Madagascar,Partly sunny. Warm,77 °F,6 mph,From North-northwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Asuncion,https://www.timeanddate.com/weather/paraguay/asuncion,Paraguay,Overcast. Mild,76 °F,9 mph,From North-northeast,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Athens,https://www.timeanddate.com/weather/greece/athens,Greece,Cool,50 °F,7 mph,From East,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Atlanta,https://www.timeanddate.com/weather/usa/atlanta,USA,Mostly cloudy. Cool,49 °F,0 mph,,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Auckland,https://www.timeanddate.com/weather/new-zealand/auckland,New Zealand,Broken clouds. Mild,70 °F,18 mph,From West-northwest,Thu 8:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Baghdad,https://www.timeanddate.com/weather/iraq/baghdad,Iraq,Fog. Chilly,28 °F,0 mph,,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Bangkok,https://www.timeanddate.com/weather/thailand/bangkok,Thailand,Passing clouds. Warm,86 °F,2 mph,From North,Thu 2:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Barcelona,https://www.timeanddate.com/weather/spain/barcelona,Spain,Clear. Cool,46 °F,16 mph,From North-northwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Beijing,https://www.timeanddate.com/weather/china/beijing,China,Chilly,31 °F,2 mph,From North-northeast,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Beirut,https://www.timeanddate.com/weather/lebanon/beirut,Lebanon,Partly sunny. Cool,50 °F,2 mph,From North,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Belgrade,https://www.timeanddate.com/weather/serbia/belgrade,Serbia,Light rain. Fog,36 °F,8 mph,From West-southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Bengaluru,https://www.timeanddate.com/weather/india/bengaluru,India,Clear. Warm,81 °F,12 mph,From East,Thu 1:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Berlin,https://www.timeanddate.com/weather/germany/berlin,Germany,Broken clouds. Quite cool,45 °F,10 mph,From West,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Bogota,https://www.timeanddate.com/weather/colombia/bogota,Colombia,Passing clouds. Cool,55 °F,6 mph,From Northeast,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Boston,https://www.timeanddate.com/weather/usa/boston,USA,Passing clouds. Chilly,36 °F,0 mph,,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Brasilia,https://www.timeanddate.com/weather/brazil/brasilia,Brazil,Clear. Mild,68 °F,2 mph,From West-northwest,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Brisbane,https://www.timeanddate.com/weather/australia/brisbane,Australia,Hot,90 °F,2 mph,From North,Thu 5:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Brussels,https://www.timeanddate.com/weather/belgium/brussels,Belgium,Passing clouds. Cool,50 °F,14 mph,From West-southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Bucharest,https://www.timeanddate.com/weather/romania/bucharest,Romania,Passing clouds. Chilly,30 °F,3 mph,From West,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Budapest,https://www.timeanddate.com/weather/hungary/budapest,Hungary,Partly sunny. Chilly,37 °F,13 mph,From West-northwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Buenos Aires,https://www.timeanddate.com/weather/argentina/buenos-aires,Argentina,Passing clouds. Mild,63 °F,7 mph,From West-southwest,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Cairo,https://www.timeanddate.com/weather/egypt/cairo,Egypt,Scattered clouds. Refreshingly cool,57 °F,10 mph,From South,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Calgary,https://www.timeanddate.com/weather/canada/calgary,Canada,Passing clouds. Cool,46 °F,5 mph,From West-northwest,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Canberra,https://www.timeanddate.com/weather/australia/canberra,Australia,Sunny. Pleasantly warm,81 °F,15 mph,From Northwest,Thu 6:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Cape Town,https://www.timeanddate.com/weather/south-africa/cape-town,South Africa,Sunny. Pleasantly warm,86 °F,3 mph,From North,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Caracas,https://www.timeanddate.com/weather/venezuela/caracas,Venezuela,Clear. Warm,79 °F,0 mph,,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Casablanca,https://www.timeanddate.com/weather/morocco/casablanca,Morocco,Passing clouds. Cool,48 °F,6 mph,From South-southwest,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Chicago,https://www.timeanddate.com/weather/usa/chicago,USA,Passing clouds. Chilly,35 °F,7 mph,From South-southwest,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Copenhagen,https://www.timeanddate.com/weather/denmark/copenhagen,Denmark,Passing clouds. Quite cool,41 °F,15 mph,From West-northwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Dallas,https://www.timeanddate.com/weather/usa/dallas,USA,Clear. Cool,46 °F,0 mph,,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Dar es Salaam,https://www.timeanddate.com/weather/tanzania/dar-es-salaam,Tanzania,Scattered clouds. Warm,81 °F,5 mph,From South-southwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Darwin,https://www.timeanddate.com/weather/australia/darwin,Australia,Sunny. Hot,91 °F,10 mph,From North,Thu 5:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Denver,https://www.timeanddate.com/weather/usa/denver,USA,Passing clouds. Chilly,30 °F,10 mph,From South,Thu 12:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Detroit,https://www.timeanddate.com/weather/usa/detroit,USA,Overcast. Chilly,36 °F,5 mph,From Southwest,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Dhaka,https://www.timeanddate.com/weather/bangladesh/dhaka,Bangladesh,Sunny. Pleasantly warm,80 °F,0 mph,,Thu 1:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Doha,https://www.timeanddate.com/weather/qatar/doha,Qatar,Passing clouds. Mild,68 °F,20 mph,From North-northwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Dubai,https://www.timeanddate.com/weather/united-arab-emirates/dubai,United Arab Emirates,Passing clouds. Mild,75 °F,18 mph,From West,Thu 11:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Dublin,https://www.timeanddate.com/weather/ireland/dublin,Ireland,Partly cloudy. Cool,50 °F,24 mph,From West-northwest,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Edmonton,https://www.timeanddate.com/weather/canada/edmonton,Canada,Overcast. Chilly,32 °F,10 mph,From South,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Frankfurt,https://www.timeanddate.com/weather/germany/frankfurt,Germany,Light rain. Broken clouds,43 °F,10 mph,From South-southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Guatemala City,https://www.timeanddate.com/weather/guatemala/guatemala-city,Guatemala,Rain. Passing clouds,61 °F,16 mph,From North-northeast,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Halifax,https://www.timeanddate.com/weather/canada/halifax,Canada,Clear. Chilly,27 °F,8 mph,From West,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Hanoi,https://www.timeanddate.com/weather/vietnam/hanoi,Vietnam,Overcast. Mild,70 °F,12 mph,From Northeast,Thu 2:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Harare,https://www.timeanddate.com/weather/zimbabwe/harare,Zimbabwe,Partly sunny. Mild,72 °F,18 mph,From East,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Havana,https://www.timeanddate.com/weather/cuba/havana,Cuba,Passing clouds. Mild,68 °F,1 mph,From North,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Helsinki,https://www.timeanddate.com/weather/finland/helsinki,Finland,Passing clouds. Chilly,28 °F,16 mph,From South-southeast,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Hong Kong,https://www.timeanddate.com/weather/hong-kong/hong-kong,Hong Kong,Scattered clouds. Mild,70 °F,16 mph,From North-northwest,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Honolulu,https://www.timeanddate.com/weather/usa/honolulu,USA,Passing clouds. Mild,74 °F,18 mph,From East-northeast,Wed 9:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Houston,https://www.timeanddate.com/weather/usa/houston,USA,Passing clouds. Cool,50 °F,5 mph,From West,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Indianapolis,https://www.timeanddate.com/weather/usa/indianapolis,USA,Clear. Chilly,37 °F,13 mph,From South-southwest,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Islamabad,https://www.timeanddate.com/weather/pakistan/islamabad,Pakistan,Light rain. Overcast,54 °F,18 mph,From Northeast,Thu 12:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Istanbul,https://www.timeanddate.com/weather/turkey/istanbul,Turkey,Sunny. Cool,46 °F,16 mph,From South-southwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Jakarta,https://www.timeanddate.com/weather/indonesia/jakarta,Indonesia,Scattered clouds. Hot,93 °F,13 mph,From North,Thu 2:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Jerusalem,https://www.timeanddate.com/weather/israel/jerusalem,Israel,Chilly,47 °F,2 mph,From West,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Johannesburg,https://www.timeanddate.com/weather/south-africa/johannesburg,South Africa,Fog. Cool,62 °F,"?
+Not available",,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kabul,https://www.timeanddate.com/weather/afghanistan/kabul,Afghanistan,Light rain. Overcast,38 °F,0 mph,,Thu 12:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Karachi,https://www.timeanddate.com/weather/pakistan/karachi,Pakistan,Scattered clouds. Warm,84 °F,15 mph,From West-southwest,Thu 12:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kathmandu,https://www.timeanddate.com/weather/nepal/kathmandu,Nepal,Scattered clouds. Refreshingly cool,59 °F,3 mph,From South-southwest,Thu 1:17 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Khartoum,https://www.timeanddate.com/weather/sudan/khartoum,Sudan,Sunny. Cool,54 °F,9 mph,From North,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kingston,https://www.timeanddate.com/weather/jamaica/kingston,Jamaica,Warm,81 °F,16 mph,From East,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kinshasa,https://www.timeanddate.com/weather/congo-demrep/kinshasa,Congo Dem. Rep.,Passing clouds. Warm,77 °F,7 mph,From West-southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kiritimati,https://www.timeanddate.com/weather/kiribati/kiritimati,Kiribati,Partly cloudy. Warm,81 °F,7 mph,From Northeast,Thu 9:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kolkata,https://www.timeanddate.com/weather/india/kolkata,India,Haze. Pleasantly warm,81 °F,7 mph,From North-northwest,Thu 1:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kuala Lumpur,https://www.timeanddate.com/weather/malaysia/kuala-lumpur,Malaysia,Scattered clouds. Hot,90 °F,6 mph,From Northwest,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kuwait City,https://www.timeanddate.com/weather/kuwait/kuwait-city,Kuwait,Sunny. Cool,50 °F,18 mph,From Northwest,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Kyiv,https://www.timeanddate.com/weather/ukraine/kyiv,Ukraine,Fog. Chilly,30 °F,4 mph,From Northwest,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+La Paz,https://www.timeanddate.com/weather/bolivia/la-paz,Bolivia,Passing clouds. Cool,45 °F,7 mph,From East,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Lagos,https://www.timeanddate.com/weather/nigeria/lagos,Nigeria,Fog. Mild,76 °F,7 mph,From Northeast,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Lahore,https://www.timeanddate.com/weather/pakistan/lahore,Pakistan,Rain. More clouds than sun,55 °F,5 mph,From East-northeast,Thu 12:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Las Vegas,https://www.timeanddate.com/weather/usa/las-vegas,USA,Clear. Cool,49 °F,11 mph,From Southwest,Wed 11:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Lima,https://www.timeanddate.com/weather/peru/lima,Peru,Passing clouds. Warm,79 °F,22 mph,From South-southeast,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Lisbon,https://www.timeanddate.com/weather/portugal/lisbon,Portugal,Sleet. Fog,41 °F,1 mph,From North,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+London,https://www.timeanddate.com/weather/uk/london,United Kingdom,Drizzle. Low clouds,54 °F,15 mph,From West-southwest,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Los Angeles,https://www.timeanddate.com/weather/usa/los-angeles,USA,Clear. Refreshingly cool,59 °F,0 mph,,Wed 11:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Madrid,https://www.timeanddate.com/weather/spain/madrid,Spain,Clear. Chilly,36 °F,2 mph,From North,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Managua,https://www.timeanddate.com/weather/nicaragua/managua,Nicaragua,Passing clouds. Warm,79 °F,7 mph,From Southeast,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Manila,https://www.timeanddate.com/weather/philippines/manila,Philippines,Partly sunny. Hot,89 °F,4 mph,From East-southeast,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Melbourne,https://www.timeanddate.com/weather/australia/melbourne,Australia,Scattered clouds. Mild,68 °F,16 mph,From South,Thu 6:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Mexico City,https://www.timeanddate.com/weather/mexico/mexico-city,Mexico,Clear. Refreshingly cool,57 °F,6 mph,From East,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Miami,https://www.timeanddate.com/weather/usa/miami,USA,Passing clouds. Mild,76 °F,5 mph,From Southwest,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Minneapolis,https://www.timeanddate.com/weather/usa/minneapolis,USA,Passing clouds. Chilly,35 °F,16 mph,From Northwest,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Minsk,https://www.timeanddate.com/weather/belarus/minsk,Belarus,Passing clouds. Chilly,27 °F,1 mph,From North,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Montevideo,https://www.timeanddate.com/weather/uruguay/montevideo,Uruguay,Passing clouds. Mild,66 °F,10 mph,From Northwest,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Montréal,https://www.timeanddate.com/weather/canada/montreal,Canada,Clear. Chilly,34 °F,6 mph,From South,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Moscow,https://www.timeanddate.com/weather/russia/moscow,Russia,Low clouds. Cold,22 °F,2 mph,From East,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Mumbai,https://www.timeanddate.com/weather/india/mumbai,India,Sunny. Warm,88 °F,4 mph,From Northwest,Thu 1:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Nairobi,https://www.timeanddate.com/weather/kenya/nairobi,Kenya,Partly sunny. Mild,70 °F,9 mph,From East,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Nassau,https://www.timeanddate.com/weather/bahamas/nassau,Bahamas,Passing clouds. Mild,75 °F,6 mph,From South-southeast,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+New Delhi,https://www.timeanddate.com/weather/india/new-delhi,India,Partly sunny. Mild,73 °F,"?
+Not available",,Thu 1:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+New Orleans,https://www.timeanddate.com/weather/usa/new-orleans,USA,Clear. Cool,53 °F,13 mph,From North-northwest,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+New York,https://www.timeanddate.com/weather/usa/new-york,USA,Clear. Quite cool,44 °F,"?
+Not available",,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Oslo,https://www.timeanddate.com/weather/norway/oslo,Norway,Clear. Cold,21 °F,2 mph,From North,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Ottawa,https://www.timeanddate.com/weather/canada/ottawa,Canada,Passing clouds. Chilly,28 °F,6 mph,From South,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Paris,https://www.timeanddate.com/weather/france/paris,France,Low clouds. Cool,50 °F,12 mph,From West,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Perth,https://www.timeanddate.com/weather/australia/perth,Australia,Passing clouds. Warm,81 °F,16 mph,From West-northwest,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Philadelphia,https://www.timeanddate.com/weather/usa/philadelphia,USA,Passing clouds. Chilly,40 °F,5 mph,From Northeast,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Phoenix,https://www.timeanddate.com/weather/usa/phoenix,USA,Clear. Cool,53 °F,0 mph,,Thu 12:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Prague,https://www.timeanddate.com/weather/czech-republic/prague,Czechia,Scattered clouds. Chilly,36 °F,16 mph,From Southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Reykjavik,https://www.timeanddate.com/weather/iceland/reykjavik,Iceland,Passing clouds. Chilly,34 °F,7 mph,From East,Thu 7:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Rio de Janeiro,https://www.timeanddate.com/weather/brazil/rio-de-janeiro,Brazil,Light rain. Mostly cloudy,75 °F,5 mph,From North,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Riyadh,https://www.timeanddate.com/weather/saudi-arabia/riyadh,Saudi Arabia,Sunny. Cool,50 °F,12 mph,From North,Thu 10:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Rome,https://www.timeanddate.com/weather/italy/rome,Italy,Fog. Chilly,37 °F,2 mph,From North,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Salt Lake City,https://www.timeanddate.com/weather/usa/salt-lake-city,USA,Passing clouds. Chilly,35 °F,6 mph,From South,Thu 12:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+San Francisco,https://www.timeanddate.com/weather/usa/san-francisco,USA,Clear. Cool,50 °F,0 mph,,Wed 11:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+San Juan,https://www.timeanddate.com/weather/puerto-rico/san-juan,Puerto Rico,Partly cloudy. Warm,77 °F,5 mph,From East-southeast,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+San Salvador,https://www.timeanddate.com/weather/el-salvador/san-salvador,El Salvador,Passing clouds. Warm,77 °F,5 mph,From Northeast,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Santiago,https://www.timeanddate.com/weather/chile/santiago,Chile,Passing clouds. Cool,61 °F,6 mph,From Southeast,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Santo Domingo,https://www.timeanddate.com/weather/dominican-republic/santo-domingo,Dominican Republic,Passing clouds. Warm,80 °F,148 mph,From West-southwest,Thu 3:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+São Paulo,https://www.timeanddate.com/weather/brazil/sao-paulo,Brazil,Clear. Mild,70 °F,6 mph,From North-northwest,Thu 4:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Seattle,https://www.timeanddate.com/weather/usa/seattle,USA,Passing clouds. Cool,56 °F,13 mph,From South,Wed 11:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Seoul,https://www.timeanddate.com/weather/south-korea/seoul,South Korea,Light rain. Cloudy,41 °F,5 mph,From East,Thu 4:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Shanghai,https://www.timeanddate.com/weather/china/shanghai,China,Passing clouds. Cool,50 °F,10 mph,From North-northwest,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Singapore,https://www.timeanddate.com/weather/singapore/singapore,Singapore,Thunderstorms. Scattered clouds,82 °F,3 mph,From Northwest,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Sofia,https://www.timeanddate.com/weather/bulgaria/sofia,Bulgaria,Light snow. Overcast,28 °F,2 mph,From North,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+St. John's,https://www.timeanddate.com/weather/canada/st-johns,Canada,Overcast. Chilly,34 °F,10 mph,From South-southwest,Thu 4:02 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Stockholm,https://www.timeanddate.com/weather/sweden/stockholm,Sweden,Snow. Dense fog,32 °F,5 mph,From West,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Suva,https://www.timeanddate.com/weather/fiji/suva,Fiji,Partly sunny. Warm,80 °F,25 mph,From East,Thu 7:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Sydney,https://www.timeanddate.com/weather/australia/sydney,Australia,Partly sunny. Mild,73 °F,15 mph,From East-southeast,Thu 6:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Taipei,https://www.timeanddate.com/weather/taiwan/taipei,Taiwan,Drizzle. Broken clouds,68 °F,13 mph,From East,Thu 3:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Tallinn,https://www.timeanddate.com/weather/estonia/tallinn,Estonia,Clear. Cold,25 °F,12 mph,From South-southeast,Thu 9:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Tashkent,https://www.timeanddate.com/weather/uzbekistan/tashkent,Uzbekistan,Light rain. Overcast,44 °F,2 mph,From East-northeast,Thu 12:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Tegucigalpa,https://www.timeanddate.com/weather/honduras/tegucigalpa,Honduras,Passing clouds. Mild,64 °F,0 mph,,Thu 1:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Tehran,https://www.timeanddate.com/weather/iran/tehran,Iran,Sunny. Quite cool,41 °F,25 mph,From West,Thu 11:02 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Tokyo,https://www.timeanddate.com/weather/japan/tokyo,Japan,Light rain. Fog,46 °F,8 mph,From Northwest,Thu 4:32 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Toronto,https://www.timeanddate.com/weather/canada/toronto,Canada,Passing clouds. Chilly,36 °F,2 mph,From North,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Vancouver,https://www.timeanddate.com/weather/canada/vancouver,Canada,Mostly cloudy. Cool,52 °F,23 mph,From Southeast,Thu 12:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Vienna,https://www.timeanddate.com/weather/austria/vienna,Austria,Passing clouds. Quite cool,41 °F,21 mph,From West-northwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Warsaw,https://www.timeanddate.com/weather/poland/warsaw,Poland,Low clouds. Chilly,30 °F,5 mph,From South,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Washington DC,https://www.timeanddate.com/weather/usa/washington-dc,USA,Overcast. Cool,45 °F,0 mph,,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Winnipeg,https://www.timeanddate.com/weather/canada/winnipeg,Canada,Chilly,32 °F,2 mph,From West,Thu 2:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Yangon,https://www.timeanddate.com/weather/myanmar/yangon,Myanmar,Clear. Warm,88 °F,6 mph,From North-northwest,Thu 2:02 pm,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Zagreb,https://www.timeanddate.com/weather/croatia/zagreb,Croatia,Passing clouds. Chilly,34 °F,5 mph,From South-southeast,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
+Zürich,https://www.timeanddate.com/weather/switzerland/zurich,Switzerland,Partly cloudy. Quite cool,41 °F,9 mph,From Southwest,Thu 8:32 am,https://www.timeanddate.com/weather/,2026-12-10 07:31:59
