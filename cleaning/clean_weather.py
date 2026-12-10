@@ -35,6 +35,9 @@ SKY_GROUPS = [
     ("Cloudy", r"cloud|overcast"),
 ]
 
+# a wind reading above this with calm-looking weather is a broken station, not real weather
+MAX_REAL_WIND_MPH = 100
+
 # temperature bands in Celsius: (upper limit, label)
 TEMP_BANDS = [(0, "Freezing (below 0°C)"), (10, "Cold (0-10°C)"), (20, "Mild (10-20°C)"),
               (30, "Warm (20-30°C)"), (np.inf, "Hot (30°C+)")]
@@ -132,6 +135,14 @@ def clean(df):
     df["temp_f"] = pd.to_numeric(df["temperature"].str.extract(r"(-?\d+(?:\.\d+)?)")[0], errors="coerce")
     df["temp_c"] = ((df["temp_f"] - 32) * 5 / 9).round(1)
     df["wind_mph"] = pd.to_numeric(df["wind"].str.extract(r"(\d+(?:\.\d+)?)")[0], errors="coerce")
+
+    # found this while building the dashboard: one station reported 148 mph wind with
+    # "Passing clouds", which isn't real. Anything over 100 mph is treated as a bad reading.
+    bad_wind = df["wind_mph"] > MAX_REAL_WIND_MPH
+    if bad_wind.any():
+        print(f"wind readings over {MAX_REAL_WIND_MPH} mph set to missing:")
+        print(df.loc[bad_wind, ["city", "country", "wind", "condition"]].to_string())
+    df.loc[bad_wind, ["wind_mph", "wind_direction"]] = [np.nan, "Unknown"]
     df["wind_kmh"] = (df["wind_mph"] * 1.609).round(1)
 
     # wind direction: "From West-northwest" -> "West-northwest"
